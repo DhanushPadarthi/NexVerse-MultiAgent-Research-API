@@ -27,9 +27,9 @@ backend/    → FastAPI + Multi-Agent Pipeline (Vercel Serverless)
 
 | Layer | Technology |
 |---|---|
-| Frontend | React, TanStack Router, Vite |
+| Frontend | React, Vite |
 | Backend | FastAPI (Python) |
-| AI Agents | Groq (Llama 3.3 70B) |
+| AI Agents | Groq API |
 | Blockchain | Algorand TestNet |
 | Payment Protocol | x402 (USDC ASA) |
 | Deployment | Vercel (Frontend + Backend) |
